@@ -27,5 +27,9 @@ and `git clone` sema's github repository into that directory
 
 `$ git clone https://github.com/mimic-sussex/sema.git`
 
+Next, you need to build sema using `yarn` so that it generates the deployment folder
+
+
+
 
 
