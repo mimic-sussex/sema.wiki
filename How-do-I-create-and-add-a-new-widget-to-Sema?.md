@@ -14,7 +14,7 @@ A widget is a high-level user interface component with a specific set of functio
 
 You can create a widget just like these by adding a Svelte component to the codebase. What is a [Svelte](https://svelte.dev/tutorial/basics) component, you may ask? 
 
-"A component is a reusable self-contained block of code that encapsulates HTML, CSS and JavaScript that belong together, written into a .svelte file"
+"A component is a reusable self-contained block of code that encapsulates HTML, CSS and JavaScript that belong together, written into a .svelte file" [Svelte](https://svelte.dev/tutorial/basics) tutorial.
 
 
 For instance, below is the code for StoreInspector.svelte, the simplest Sema widget, which shows Sema's stores values, which we use to manage the Sema's application state. 
