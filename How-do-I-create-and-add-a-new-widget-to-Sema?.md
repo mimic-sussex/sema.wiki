@@ -1,1 +1,1 @@
-# How do i create and add a new widget to Sema?
+# How do I create and add a new widget to Sema?
