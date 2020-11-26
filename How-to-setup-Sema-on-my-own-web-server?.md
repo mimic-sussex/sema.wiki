@@ -25,9 +25,17 @@ and `git clone` sema's github repository into that directory
 
 `$ git clone https://github.com/mimic-sussex/sema.git`
 
-Next, you need to build sema using `yarn` so that it generates the deployment folder
+Once you have the repo cloned into you server, use `yarn` so that it installs all the node package dependencies into the `.node_modules` folder.  
 
+Next, you build sema for production, which generates the deployment folder `public`
 
+`$ yarn build`
+
+Finally, move all content of the public folder to the root of the directory from which you want to serve sema: 
+
+`$ mv public/* /var/www/NAME-OF-THE-DIRECTORY`
+
+If your Apache web server is running, you should be able to access it through the URL that you have mapped to that directory
 
 
 
