@@ -1,1 +1,1 @@
-#How do I contribute to Sema?
+# How do I contribute to Sema?
