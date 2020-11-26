@@ -1,1 +1,1 @@
-#How to setup Sema on my own web server?
+# How to setup Sema on my own web server?
