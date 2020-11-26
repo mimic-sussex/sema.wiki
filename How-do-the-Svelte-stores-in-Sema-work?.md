@@ -1,1 +1,1 @@
-#How do the Svelte stores in Sema work?
+# How do the Svelte stores in Sema work?
