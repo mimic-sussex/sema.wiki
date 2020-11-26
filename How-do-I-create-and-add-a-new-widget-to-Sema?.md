@@ -12,10 +12,12 @@ A widget is a high-level user interface component with a specific set of functio
 * Visualizers – the Audio Analyser provides a spectrogram and waveform visualizer
 * Debugger – tools that help you to inspect specific parts of the workflow, such as the grammar compiler output, the generated DSP code output, or even utility tools to which we can stream specific Sema data. 
 
-You can create a widget just like these by adding a Svelte component to the codebase. What what is a Svelte component you may ask? 
-It's nothing more than a file which contains Javascript, HTML and CSS, in an opinionated for an opinionated framework. 
+You can create a widget just like these by adding a Svelte component to the codebase. What is a [Svelte](https://svelte.dev/tutorial/basics) component, you may ask? 
 
-For instance, bellow is the code for the simplest Sema widget, which shows Sema's stores values, which we use to manage the Sema's application state. 
+"A component is a reusable self-contained block of code that encapsulates HTML, CSS and JavaScript that belong together, written into a .svelte file"
+
+
+For instance, below is the code for StoreInspector.svelte, the simplest Sema widget, which shows Sema's stores values, which we use to manage the Sema's application state. 
 
 ```
 <script>
