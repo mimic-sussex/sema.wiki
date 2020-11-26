@@ -27,7 +27,7 @@ and `git clone` sema's github repository into that directory
 
 Once you have the repo cloned into you server, use `yarn` so that it installs all the node package dependencies into the `.node_modules` folder.  
 
-Next, you build sema for production, which generates the deployment folder `public`
+Next, you build sema for *production*, which generates the deployment folder `public`
 
 `$ yarn build`
 
