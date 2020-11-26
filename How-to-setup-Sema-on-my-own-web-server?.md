@@ -19,9 +19,7 @@ Access your server via ssh and authenticate
 
 `$ ssh your-server-url`
 
-Go to your apache web space directory   
-
-/var/www/
+Go to your apache web space directory /var/www/
 
 and `git clone` sema's github repository into that directory
 
