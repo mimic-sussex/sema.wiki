@@ -49,7 +49,9 @@ We will look into these aspects separately in the next sections.
 
 ### Where do I create a widget in Sema?
 
-If you examine the structure of the repo, navigate to the folder `sema/client/components/widgets`
+If you examine the structure of the repo and navigate to the folder `sema/client/components/widgets` you will find the StoreInspector widget alongside other widgets, such as the Analyser (a more complex widget for graphics rendering in an HTML canvas) or the LiveCodeParse output, which renders the AST or error from parsing. 
+
+So this is where you can add you widget.
 
 ### Where do I create a widget in Sema?
 
