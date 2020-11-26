@@ -1,7 +1,55 @@
-Sema's Playground and Tutorials provide a grid-based dashboard system which you can extend with your own components. 
+Sema's Playground and Tutorials provide a grid-based dashboard system with widgets, that you can extend with your own components. 
 
 This page provides you with everything you need to understand and program your own component and be able to drag it to Sema's playground or tutorial. 
 
 Once your component is concluded and tested, you might want to contribute it to the main repo with a pull request.
 
- 
+### What is a widget in Sema?
+
+A widget is a high-level user interface component with a specific set of functionalities. In Sema there are a few kinds of default widgets:
+
+* Editors – code editors to edit the domain-specific language, the machine learning models Javascript code and the BNF grammar code. 
+* Visualizers – the Audio Analyser provides a spectrogram and waveform visualizer
+* Debugger – tools that help you to inspect specific parts of the workflow, such as the grammar compiler output, the generated DSP code output, or even utility tools to which we can stream specific Sema data. 
+
+You can create a widget just like these by adding a Svelte component to the codebase. What what is a Svelte component you may ask? 
+It's nothing more than a file which contains Javascript, HTML and CSS, in an opinionated for an opinionated framework. 
+
+For instance, bellow is the code for the simplest Sema widget, which shows Sema's stores values, which we use to manage the Sema's application state. 
+
+```
+<script>
+  import { items } from "../../stores/playground.js"
+</script>
+
+<style>
+.container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.scrollable {
+  flex: 1 1 auto;
+  margin: 0 0 0.5em 0;
+  overflow-y: auto;
+}
+</style>
+
+<div class='container scrollable'>
+  <pre> { JSON.stringify($items, null, 2) } </pre>
+</div>
+```
+
+Additionally, your component will have to subscribe and/or publish specific messages to the environment through the Sema's messaging system. 
+Finally, the data that your component creates, manipulates and requires to be persisted across sessions. 
+
+We will look into these aspects separately in the next sections.
+
+### Where do I create a widget in Sema?
+
+If you examine the structure of the repo, navigate to the folder `sema/client/components/widgets`
+
+### Where do I create a widget in Sema?
+
