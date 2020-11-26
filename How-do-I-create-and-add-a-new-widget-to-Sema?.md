@@ -17,7 +17,7 @@ You can create a widget just like these by adding a Svelte component to the code
 "A component is a reusable self-contained block of code that encapsulates HTML, CSS and JavaScript that belong together, written into a .svelte file"  – [Svelte](https://svelte.dev/tutorial/basics) tutorial.
 
 
-For instance, below is the code for StoreInspector.svelte, the simplest Sema widget, which shows Sema's stores values, which we use to manage the Sema's application state. 
+For instance, below is the code for StoreInspector.svelte, the simplest Sema widget that shows values from Sema's stores, which we use to manage the Sema's application state. 
 
 ```
 <script>
@@ -45,7 +45,7 @@ For instance, below is the code for StoreInspector.svelte, the simplest Sema wid
 ```
 
 Additionally, your component will have to subscribe and/or publish specific messages to the environment through the Sema's messaging system. 
-Finally, the data that your component creates, manipulates and requires to be persisted across sessions. 
+Finally, the data that your component creates and manipulates, needs to be managed and persisted across sessions. 
 
 We will look into these aspects separately in the next sections.
 
@@ -53,7 +53,31 @@ We will look into these aspects separately in the next sections.
 
 If you examine the structure of the repo and navigate to the folder `sema/client/components/widgets` you will find the StoreInspector widget alongside other widgets, such as the Analyser (a more complex widget for graphics rendering in an HTML canvas) or the LiveCodeParse output, which renders the AST or error from parsing. 
 
-So this is where you can add you widget.
+So this folder is where you can add you widget.
 
-### Where do I create a widget in Sema?
+### What do I need to do to manage the data and application state for my widget?
 
+If you read the wiki page about [Stores](https://github.com/mimic-sussex/sema/wiki/How-do-the-Svelte-stores-in-Sema-work%3F), you need to extend a few functions with the type of your widget:
+
+in the *createNewItem* function you need to add a case clause for your widget type  
+```
+		case "storeInspector":
+			component = {
+				component: StoreInspector,
+				background: "#d1d5ff",
+			};
+			break;
+
+		case "YOUR-WIDGET-TYPE":
+			component = {
+				component: Analyser,
+				background: "#ffffff",
+				mode: "",
+			};
+			break;
+```
+
+
+hydrateJSONcomponent
+
+sidebarDebuggerOptions
