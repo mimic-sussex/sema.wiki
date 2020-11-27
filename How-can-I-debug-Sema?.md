@@ -8,7 +8,7 @@ If you want to use the handy VS Code's built-in debugger with Sema (breakpoints,
 
 and here's the config for the debuggers {} launch.json 
 
-`
+```
 {
   // Use IntelliSense to learn about possible attributes.
   // Hover to view descriptions of existing attributes.
@@ -24,7 +24,7 @@ and here's the config for the debuggers {} launch.json
     }
   ]
 }
-`
+```
 
 these will fix the "Breakpoint set but not yet bound" on the Svelte components hierarchy
 
