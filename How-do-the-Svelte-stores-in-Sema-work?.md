@@ -1,10 +1,19 @@
 
+"a store is simply an object with a subscribe method that allows interested parties to be notified whenever the store value changes." – 
+[Svelte tutorial](https://svelte.dev/tutorial/writable-stores)
+
+Svelte provides a pattern called *stores* for isolating values that need to be accessed by multiple components or modules. It is a way to organise your application state across.
+
+There are groups of stores for Sema's main application areas Playground and Tutorial:
+ 
+
+
 ```
 /**
  * @storable wraps the Svelte "writable store" pattern to automatically synchronize a store with local storage 
  * * synchronize here is bidirectional which means both serializing the store value to a corresponding local storage item
  * * and reading from a local storage item and hydrating the JSON descriptors
- * ! HANDLE WITH CARE, requires a good understading of the Svelte store mechanism, the concepts of serialisation and hydration, and local storage
+ * ! HANDLE WITH CARE, requires a good understanding of the Svelte store mechanism, the concepts of serialisation and hydration, and local storage
  * @key text descriptor for the store in the local storage
  * @initialValue initial default value for store
  */
