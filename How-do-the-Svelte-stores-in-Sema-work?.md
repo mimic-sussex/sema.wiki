@@ -2,9 +2,9 @@
 "a store is simply an object with a subscribe method that allows interested parties to be notified whenever the store value changes." – 
 [Svelte tutorial](https://svelte.dev/tutorial/writable-stores)
 
-Svelte provides a pattern called *stores* for isolating values that need to be accessed by multiple components or modules. It is a way to organise your application state across.
+Svelte provides a pattern called *stores* for isolating values that need to be accessed by multiple components or modules. It is a way to organise and manage your application state.
 
-Depending on your architectural design you may want to group store according to your applications main logical areas or interfaces. In Sema there groups of stores for Playground, Tutorial and common areas that you can find in the `sema/client/stores/` folder.
+Depending on your architectural design you may want to group stores according to your applications main logical areas or interfaces. In Sema, there groups of stores for Playground, Tutorial and common areas that you can find in the `sema/client/stores/` folder.
 
 If you take for instance `sema/client/stores/playground.js` which contains all the stores for the Playground area, you might find exported variables set to  values such as `writable(DEFAULT-VALUE)` or `storable(LOCALSTORAGE-KEY, DEFAULT-VALUE)`. 
 
