@@ -57,14 +57,24 @@ So this folder is where you can add you widget.
 
 ### What do I need to do to manage the data and application state for my widget?
 
-If you read the wiki page about [Stores](https://github.com/mimic-sussex/sema/wiki/How-do-the-Svelte-stores-in-Sema-work%3F), you need to extend a few functions with the type of your widget (i.e. YOUR-WIDGET-TYPE):
+If you read the wiki page about [Stores](https://github.com/mimic-sussex/sema/wiki/How-do-the-Svelte-stores-in-Sema-work%3F), you need to import your component to the Playground stores (sema/client/components/stores/playground)
 
-in the *createNewItem* function, you need to add a case clause for your widget type 
+```
+import ModelEditor from "../components/editors/ModelEditor.svelte";
+```
+
+and extend a few functions with its widget type (i.e. YOUR-WIDGET-TYPE):
+
+
+in the **createNewItem** function, you need to add a case clause for your widget type 
 ```
 /**
- * The @createNewItem function creates a new widget as new grid item object with properties that will be (de)serialized to the layout 
- * It wraps up components (e.g. editor) with a considerable load time and needs to be asynchronous
- * * NEED TO use traditional function declaration to prevent Temporal Dead Zone issue 
+ * @createNewItem creates a new widget as new grid item object with properties that will be (de)serialized to the layout 
+ * wraps up components (e.g. LiveCodeEditor) which may have considerable load time thus needs to be asynchronous
+ * ! NEED TO use traditional function declaration to prevent Temporal Dead Zone issue 
+ * TODO: Refactor to TS to apply inheritance and define parameter types
+ * @param widget type (e.g 'liveCodeEditor')
+ * @param content data hold held by the widget (e.g. liveCodeSource)
  */
 export async function createNewItem (type, content){
 	let component;
@@ -87,6 +97,24 @@ export async function createNewItem (type, content){
 ```
 
 
-hydrateJSONcomponent
-
-sidebarDebuggerOptions
+in the **hydrateJSONcomponent** function, you need to add a case clause for your widget type 
+```
+/**
+ * @hydrateJSONcomponent receives a JSON description for a grid item and creates a 'live' Svelte component for the grid as new grid item object 
+ * TODO: Refactor to TS to apply inheritance and define parameter types
+ * @param item JSON grid item component description
+ */
+export function hydrateJSONcomponent (item){
+	if (item !== 'undefined' && item.type !== 'undefined') {
+		switch (item.type) {
+			case "liveCodeEditor":
+				item.component = LiveCodeEditor;
+				// await populateStoresWithFetchedProps(item);
+				break;
+			case "YOUR-WIDGET-TYPE":
+				item.component = YOUR-WIDGET-SVELTE-COMPONENT;
+				// grammarEditorValue.set(item.data); // Set the store value with grammar value deserialised from data
+				break;
+                        ...
+```
+Finally you need to add a label and **sidebarDebuggerOptions**
