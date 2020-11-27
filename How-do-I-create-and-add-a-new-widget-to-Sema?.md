@@ -57,10 +57,15 @@ So this folder is where you can add you widget.
 
 ### What do I need to do to manage the data and application state for my widget?
 
-If you read the wiki page about [Stores](https://github.com/mimic-sussex/sema/wiki/How-do-the-Svelte-stores-in-Sema-work%3F), you need to extend a few functions with the type of your widget:
+If you read the wiki page about [Stores](https://github.com/mimic-sussex/sema/wiki/How-do-the-Svelte-stores-in-Sema-work%3F), you need to extend a few functions with the type of your widget (i.e. YOUR-WIDGET-TYPE):
 
-in the *createNewItem* function you need to add a case clause for your widget type  
+in the *createNewItem* function, you need to add a case clause for your widget type 
 ```
+/**
+ * The @createNewItem function creates a new widget as new grid item object with properties that will be (de)serialized to the layout 
+ * It wraps up components (e.g. editor) with a considerable load time and needs to be asynchronous
+ * * NEED TO use traditional function declaration to prevent Temporal Dead Zone issue 
+ */
 export async function createNewItem (type, content){
 	let component;
 	switch (type) {
