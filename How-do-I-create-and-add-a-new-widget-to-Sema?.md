@@ -117,4 +117,20 @@ export function hydrateJSONcomponent (item){
 				break;
                         ...
 ```
-Finally you need to add a label and **sidebarDebuggerOptions**
+
+Finally, you might need to add a label to the stores of a combo box selector **sidebarDebuggerOptions**
+
+```
+// Dashboard Store for Live Code Editor options in Sidebar component
+export const sidebarDebuggerOptions = writable([
+	{ id: 0, disabled: false, type: ``, text: `Debuggers`, content: "" },
+	{
+		id: 1,
+		disabled: false,
+		type: `grammarCompileOutput`,
+		text: `Grammar Compiler Output`,
+		content: "",
+	},
+        ...
+```
+
