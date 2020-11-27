@@ -8,14 +8,14 @@ Depending on your architectural design you may want to group store according to 
 
 If you take for instance `sema/client/stores/playground.js` which contains all the stores for the Playground area, you might find exported variables set to  values such as `writable(DEFAULT-VALUE)` or `storable(LOCALSTORAGE-KEY, DEFAULT-VALUE)`. 
 
-An example of the former is *isSelectLiveCodeEditorDisabled* to which the state of a UI element, the LiveCodeEditor selector, is bound. 
+An example of the former is ***isSelectLiveCodeEditorDisabled*** to which the state of a UI element, the LiveCodeEditor selector, is bound. 
 
 ```
 export const isSelectLiveCodeEditorDisabled = writable(false);
 ```
 
 
-An example of the later is *items*, which holds the current dashboard layout state in a JSON object with all widgets, their properties and values.
+An example of the later is ***items***, which holds the current dashboard layout state in a JSON object with all widgets, their properties and values.
  
 ```
 // Dashboard layout in items list
@@ -23,7 +23,7 @@ export const items = storable("playground", originalItems); // localStorageWrapp
 ```
 
 
-Please note that *items* uses **storable** a function that extends *writable* to synchronize a store with local storage 
+Please note that ***items*** uses ***storable*** a function that extends ***writable*** to synchronize a store with local storage 
 
 ```
 /**
