@@ -23,6 +23,7 @@ export const items = storable("playground", originalItems); // localStorageWrapp
 ```
 
 
+Please note that *items* uses **storable** a function that extends *writable* to synchronize a store with local storage 
 
 ```
 /**
