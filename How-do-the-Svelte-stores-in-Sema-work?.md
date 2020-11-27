@@ -23,7 +23,7 @@ export const items = storable("playground", originalItems); // localStorageWrapp
 ```
 
 
-Please note that ***items*** uses ***storable*** a function that extends ***writable*** to synchronize a store with local storage 
+Please note that ***items*** uses ***storable*** a function that extends ***writable*** to synchronize a Svelte store with your browser's local storage. This enables Sema to persist the playground data (layout, items, code, etc) across sessions. 
 
 ```
 /**
