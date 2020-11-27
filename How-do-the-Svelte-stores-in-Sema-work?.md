@@ -4,8 +4,24 @@
 
 Svelte provides a pattern called *stores* for isolating values that need to be accessed by multiple components or modules. It is a way to organise your application state across.
 
-There are groups of stores for Sema's main application areas Playground and Tutorial:
+Depending on your architectural design you may want to group store according to your applications main logical areas or interfaces. In Sema there groups of stores for Playground, Tutorial and common areas that you can find in the `sema/client/stores/` folder.
+
+If you take for instance `sema/client/stores/playground.js` which contains all the stores for the Playground area, you might find exported variables set to  values such as `writable(DEFAULT-VALUE)` or `storable(LOCALSTORAGE-KEY, DEFAULT-VALUE)`. 
+
+An example of the former is *isSelectLiveCodeEditorDisabled* to which the state of a UI element, the LiveCodeEditor selector, is bound. 
+
+```
+export const isSelectLiveCodeEditorDisabled = writable(false);
+```
+
+
+An example of the later is *items*, which holds the current dashboard layout state in a JSON object with all widgets, their properties and values.
  
+```
+// Dashboard layout in items list
+export const items = storable("playground", originalItems); // localStorageWrapper
+```
+
 
 
 ```
