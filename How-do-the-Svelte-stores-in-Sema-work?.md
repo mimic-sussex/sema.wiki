@@ -65,3 +65,5 @@ export function storable(key, initialValue) {
 	};
 }
 ```
+
+Stores implement the Observer pattern and can make your application truly reactive. One of the main benefits of this design is, for instance, if you want to add a new widget to the Playground's dashboard, you just need to add to ***items*** and it will notify the necessary part of the application to update its visual state. 
