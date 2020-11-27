@@ -61,6 +61,9 @@ If you read the wiki page about [Stores](https://github.com/mimic-sussex/sema/wi
 
 in the *createNewItem* function you need to add a case clause for your widget type  
 ```
+export async function createNewItem (type, content){
+	let component;
+	switch (type) {
 		case "storeInspector":
 			component = {
 				component: StoreInspector,
@@ -75,6 +78,7 @@ in the *createNewItem* function you need to add a case clause for your widget ty
 				mode: "",
 			};
 			break;
+                ...
 ```
 
 
