@@ -40,7 +40,6 @@ export function storable(key, initialValue) {
 
 	let json = localStorage.getItem(key); // get the last value from localStorage
 	if (json) {
-		// set( JSON.parse(json));
 		set(JSON.parse(json).map(item => hydrateJSONcomponent(item))); // use the value from localStorage if it exists
 	}
 
