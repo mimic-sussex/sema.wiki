@@ -1,15 +1,21 @@
-Sema has a modular and highly decoupled architecture. Its core blocks, such as the audio engine, worker threads, and presentation layer are self-contained components that communicate using a message-oriented subsystem (i.e. a publish-subscribe model with a message protocol).
+Sema has a modular, decoupled and extensible architecture. Its core blocks, such as the audio engine, worker threads, and presentation layer are self-contained components that communicate using a message-oriented subsystem (i.e. a publish-subscribe model with a message protocol). 
 
+To make Sema easily extensible, its frontend architecture is mostly a shell which is populated on load or on request with dynamic content from JSON web services.
 
 ![Sema Architecture](https://github.com/mimic-sussex/sema/blob/master/docs/img/sema-architecture.png)
 
-For more details about how to use the publish-subscribe message-oriented system check [here](https://github.com/mimic-sussex/sema/wiki/The-publish%E2%80%93subscribe-messaging-system).
+This wiki provides a walkthrough of most important architectural decisions and core component of Sema. It is structured as follows: 
 
-For the audio engine, check 
+* [the publish-subscribe message-oriented system](https://github.com/mimic-sussex/sema/wiki/The-publish%E2%80%93subscribe-messaging-system).
 
-For the worker threads, check 
+* [the WAAPI *AudioWorklet*-based signal engine]()
 
-For the application state management and how the stores work, check [here](https://github.com/mimic-sussex/sema/wiki/How-do-the-Svelte-stores-in-Sema-work%3F).
+* [worker threads for machine learning and language interpretation workflows]()
 
-For the presentation layer and user interface components, check 
+* [how application state management and *Stores* work](https://github.com/mimic-sussex/sema/wiki/How-do-the-Svelte-stores-in-Sema-work%3F).
 
+* [the presentation layer and user interface components](https://github.com/mimic-sussex/sema/wiki/Sema's-presentation-layer-and-user-interface) 
+
+* [how Sema implements and consumes web services](https://github.com/mimic-sussex/sema/wiki/How-Sema-implements-and-uses-web-services).
+
+* [utilities and workflow to debug Sema](https://github.com/mimic-sussex/sema/wiki/How-can-I-debug-Sema%3F)
