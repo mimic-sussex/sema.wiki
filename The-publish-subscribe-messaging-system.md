@@ -60,6 +60,6 @@ In turn, the [Analyser](https://github.com/mimic-sussex/sema/blob/master/client/
 
     messaging.subscribe('analyser-data', e => updateAnalyserByteData(e) );
 
-});
+  });
 ```
 
