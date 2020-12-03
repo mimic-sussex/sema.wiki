@@ -3,7 +3,7 @@ Sema has a modular and highly decoupled architecture. Its core blocks, such as t
 
 ![Sema Architecture](https://github.com/mimic-sussex/sema/blob/master/docs/img/sema-architecture.png)
 
-For more details about how to use the message-oriented system check
+For more details about how to use the publish-subscribe message-oriented system check [here](https://github.com/mimic-sussex/sema/wiki/The-publish%E2%80%93subscribe-messaging-system)
 
 For the audio engine, check 
 
