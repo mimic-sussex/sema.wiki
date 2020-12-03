@@ -1,4 +1,4 @@
-This page provides some utilities for debugging Sema
+This page suggests some utilities for debugging Sema
 
 ## VS Code's built-in debugger configuration (launch.json)
 
