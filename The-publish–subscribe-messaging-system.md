@@ -52,7 +52,7 @@ In turn, the [Analyser](https://github.com/mimic-sussex/sema/blob/master/client/
   let messaging = new PubSub()
 
   onMount(async () => {
-    // Request the creation of an WAAPI analyser to the Audio Engine
+    // Request the creation of a WAAPI analyser to the Audio Engine
     
     messaging.publish("add-engine-analyser", { id } );
 
