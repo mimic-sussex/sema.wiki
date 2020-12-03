@@ -10,7 +10,7 @@ To use the messaging subsystem, you need to import *PubSub*, create a local inst
     this.messaging = new PubSub();
 ```
 
-To subscribe to messages by topic, we use a "lowercase-lowercase" format convention such as *add-eval-dsp* or *stop-audio*, and associate it with a local event handler function.
+To subscribe to messages by topic, we use a "lowercase-lowercase" format convention such as *add-eval-dsp* or *stop-audio*, and associate it with a local event handler function. For instance the audioEngine subscribes to all these messages:
 
 ```
     this.messaging.subscribe("eval-dsp", e => this.evalDSP(e));
@@ -35,12 +35,31 @@ To subscribe to messages by topic, we use a "lowercase-lowercase" format convent
     );
 ```
 
-To publish messages with a specific topic, we use the same "lowercase-lowercase" format convention such as *analyser-data*, with a JSON object for payload.
+To publish messages with a specific topic, we use the same "lowercase-lowercase" format convention such as *analyser-data*, with a JSON object for payload. For instance, the [audioEngine](https://github.com/mimic-sussex/sema/blob/master/client/audioEngine/audioEngine.js) publishes analyser data for rendering in the [Analyser](https://github.com/mimic-sussex/sema/blob/master/client/components/widgets/Analyser.svelte) widget. 
 
 ```
 const analyserPollingLoop = () => {
         analyserData = this.pollAnalyserData(analyser);
 
         this.messaging.publish("analyser-data", analyserData);
+```
+
+In turn, the [Analyser](https://github.com/mimic-sussex/sema/blob/master/client/components/widgets/Analyser.svelte) widget, on load, both publishes and subscribes to the Audio engine using the messaging system
+
+```
+  import { PubSub } from '../../messaging/pubSub.js';
+
+  let messaging = new PubSub()
+
+  onMount(async () => {
+    // Request the creation of an WAAPI analyser to the Audio Engine
+    
+    messaging.publish("add-engine-analyser", { id } );
+
+    canvas.addEventListener('click', () => toggleRendering(), false);
+
+    messaging.subscribe('analyser-data', e => updateAnalyserByteData(e) );
+
+	});
 ```
 
