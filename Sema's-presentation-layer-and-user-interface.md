@@ -2,12 +2,30 @@ Sema's presentation layer and user interface components provide the user with cl
 
 The main panels—Playground and Tutorial—are implemented with Svelte component hierarchies and controlled by a client-side routing system as application routes. The client-side routing system (Sema uses [Routify](https://routify.dev/)) allows the user to access and navigate between `pages` such as the Playground and each of the Tutorial subpage without server redirects, all with client-side, single page application behaviour. This will also allow deep-indexing, sharability, and better SEO in the future. 
 
-Routes are generated automatically based on the ***routes*** folder structure ([https://github.com/mimic-sussex/sema/tree/master/client/routes](https://github.com/mimic-sussex/sema/tree/master/client/routes)).
+
+Routes are generated automatically based on the ***routes*** folder structure ([https://github.com/mimic-sussex/sema/tree/master/client/routes](https://github.com/mimic-sussex/sema/tree/master/client/routes)). In the folder, there is a [main container component](https://github.com/mimic-sussex/sema/blob/master/client/routes/_layout.svelte) and Svelte components for each main route or sub-routes, [playground.svelte](https://github.com/mimic-sussex/sema/blob/master/client/routes/playground.svelte) and [tutorial/*](https://github.com/mimic-sussex/sema/tree/master/client/routes/tutorial) 
 
 In the Playground panel, the user can customize his workspace and freely explore the live coding, language design, and ML workflows. 
 
 ![playground](https://github.com/mimic-sussex/sema/blob/master/docs/img/playground.png)
 
+```
+<div class="container">
+  <div class="sidebar-container">
+    <Sidebar />
+  </div>
+  <div class="dashboard-container scrollable">
+    <Dashboard  {items}
+                {breakpoints}
+                {cols}
+                {rowHeight}
+                {gap}
+                on:update={ e => update(e) }
+                />
+  </div>
+</div>
+
+```
 
 In the Tutorials panel, the user may engage in a guided tour with tutorials, each structured with a custom layout, different levels of granularity and gradually increased challenge.
 
