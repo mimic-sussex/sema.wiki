@@ -13,5 +13,5 @@ In the Tutorials panel, the user may engage in a guided tour with tutorials, eac
 
 ![tutorial](https://github.com/mimic-sussex/sema/blob/master/docs/img/tutorial.png)
 
-Sema uses a custom 3rd-party Svelte component [svelte-grid](https://svelte-grid.now.sh/)
+To support custom configurable layout and responsive dashboard behaviour, Sema uses a custom 3rd-party Svelte component [svelte-grid](https://svelte-grid.now.sh/).
 
