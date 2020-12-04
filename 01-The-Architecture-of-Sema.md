@@ -12,7 +12,7 @@ This wiki provides a walkthrough of most important architectural decisions and c
 
 * [worker threads for machine learning and language interpretation workflows]()
 
-* [how application state management and *Stores* work](https://github.com/mimic-sussex/sema/wiki/How-do-the-Svelte-stores-in-Sema-work%3F).
+* [how does application state management and *Stores* work](https://github.com/mimic-sussex/sema/wiki/013-Application-State-Management-with-Svelte-stores).
 
 * [the presentation layer and user interface components](https://github.com/mimic-sussex/sema/wiki/Sema's-presentation-layer-and-user-interface) 
 
