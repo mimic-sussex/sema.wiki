@@ -1,4 +1,4 @@
-Sema's Playground and Tutorials provide a grid-based dashboard system with widgets, that you can extend with your own components. 
+Sema's Playground and Tutorials provide a grid-based dashboard system with widgets that you can extend with your own components. 
 
 This page provides you with everything you need to understand and program your own component and be able to drag it to Sema's playground or tutorial. 
 
