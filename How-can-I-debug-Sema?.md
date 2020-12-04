@@ -53,9 +53,7 @@ Install this on the Chrome instance spawned by the VS Code debugger
 
 ## Web-audio-inspector
 
-Chrome extension adds a panel to Chrome Developer Tools that for inspecting the live web audio graph of a web page. 
-
-There is a shortcoming though there is no wrapper for AudioWorklet node wrappers.
+Chrome extension adds a panel to Chrome Developer Tools that for inspecting the live web audio graph of a web page. This might be useful to inspect the connection of different WAAPI nodes such as the inputs, audio analysers or destination. There is a shortcoming though as there is no wrapper for AudioWorklet nodes.
 
 https://chrome.google.com/webstore/detail/web-audio-inspector
 
