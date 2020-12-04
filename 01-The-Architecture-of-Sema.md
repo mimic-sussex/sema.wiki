@@ -4,7 +4,7 @@ To make Sema easily extensible, its frontend architecture is mostly a shell whic
 
 ![Sema Architecture](https://github.com/mimic-sussex/sema/blob/master/docs/img/sema-architecture.png)
 
-This wiki provides a walkthrough of most important architectural decisions and core component of Sema. It is structured as follows: 
+This wiki provides a walkthrough of most important architectural decisions and core components of Sema. It is structured as follows: 
 
 * [the publish-subscribe message-oriented system](https://github.com/mimic-sussex/sema/wiki/The-publish%E2%80%93subscribe-messaging-system).
 
