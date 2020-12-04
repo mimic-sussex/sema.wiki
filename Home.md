@@ -1,5 +1,7 @@
 ## Welcome to the Sema wiki!
 
+[What is the architecture of Sema?](https://github.com/mimic-sussex/sema/wiki/the-architecture-of-Sema)
+
 [How to setup Sema on my own web server?](https://github.com/mimic-sussex/sema/wiki/How-to-setup-Sema-on-my-own-web-server%3F)
 
 A step-by-step tutorial on how to setup Sema on your own server.
@@ -13,6 +15,6 @@ A step-by-step tutorial on how to setup Sema on your own server.
 
 [How do the Svelte stores in Sema work?](https://github.com/mimic-sussex/sema/wiki/How-do-the-Svelte-stores-in-Sema-work%3F)
 
-[What is the architecture of Sema?](https://github.com/mimic-sussex/sema/wiki/What-is-the-architecture-of-Sema%3F)
+
 
 [How does Sema implement and use web services](https://github.com/mimic-sussex/sema/wiki/How-Sema-implements-and-uses-web-services)
