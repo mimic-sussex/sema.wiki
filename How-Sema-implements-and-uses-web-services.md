@@ -49,7 +49,7 @@ The Tutorial service structures a *table of contents* and the respective hierarc
 
 Other fundamental knowledge about the **Languages** and **Tutorial** JSON web services is where they are consumed in Sema. That is precisely in the main container route [sema/client/routes/_layout.svelte](https://github.com/mimic-sussex/sema/blob/master/client/routes/_layout.svelte), which is created when Sema loads. 
 
-The content is fetched from the **Languages** service to populate the Playground's sidebar, a UI element that presents options to create code editor widgets in the dashboard. The `$` is Svelte's reactive operator, which is used here trigger `loadSidebarLiveCodeOptions` which in turn makes an asynchronous request and populates the sidebar's store `$sidebarLiveCodeOptions`
+The content is fetched from the **Languages** service to populate the Playground's sidebar, a UI element that presents options to create code editor widgets in the dashboard. The `$:` is Svelte's reactive expression operator, which is used here trigger `loadSidebarLiveCodeOptions`, which in turn makes an asynchronous request and populates the sidebar's store `$sidebarLiveCodeOptions`.
 
 ```
   $: loadSidebarLiveCodeOptions();
