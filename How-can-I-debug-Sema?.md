@@ -1,8 +1,7 @@
 This page suggests some utilities and workflow conventions for debugging Sema. 
 
-Debugging the audioEngine maxi-processor (i.e. an AudioWorklet Processor) is limited to the exception catching set on the side of the audio engine AudioWorklet node's messaging port and typical `console.log`.
+You may setup VS Code built-in debugger to interactively inspect the execution flow and call stack through breakpoints (see below). The exception is debugging the audioEngine maxi-processor (i.e. the AudioWorklet processor) which is limited to the exception catching set on the side of the audio engine AudioWorklet node's messaging port and typical `console.log`.
 
-Apart from that, you may setup VS Code built-in debugger to interactively inspect the execution flow and call stack through breakpoints.  
 
 A useful convention for logging to the console is to message `DEBUG:class:method:` 
 
