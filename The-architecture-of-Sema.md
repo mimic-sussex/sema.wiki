@@ -1,6 +1,6 @@
 Sema has a modular, decoupled and extensible architecture. Its core blocks, such as the audio engine, worker threads, and presentation layer are self-contained components that communicate using a message-oriented subsystem (i.e. a publish-subscribe model with a message protocol). 
 
-To make Sema easily extensible, its frontend architecture is mostly a shell which is populated on load or on request with dynamic content from JSON web services.
+To make Sema easily extensible, its frontend architecture is mostly a shell which is populated with dynamic content on load or on request from JSON web services.
 
 ![Sema Architecture](https://github.com/mimic-sussex/sema/blob/master/docs/img/sema-architecture.png)
 
