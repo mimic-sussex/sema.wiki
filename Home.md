@@ -1,6 +1,6 @@
 ## Welcome to the Sema wiki!
 
-This wiki is a resource with technical details that will help you understand what Sema is. It guides your learning using a set of questions such as:    
+This wiki is a technical resource that will help you understand what Sema is and how it is built. You use it to guide your learning and answer questions such as:    
 
 [What is the architecture of Sema?](https://github.com/mimic-sussex/sema/wiki/the-architecture-of-Sema)
 
