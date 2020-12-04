@@ -1,6 +1,6 @@
 Sema has a couple of JSON web services implemented for content extensibility. The following sections explain how the services are structured, where are they published, how they can be extended and finally, where they are consumed in Sema.  
 
-## the **Languages** service
+## The **Languages** service
 
 The first service to consider is the **Languages** service, which indicates which languages are published and available to populate Sema with their assets.  You can find it in Sema's solution in [sema/assets/languages/languages.json](https://github.com/mimic-sussex/sema/blob/master/assets/languages/languages.json) or published in `https://YOUR-SEMA-INSTANCE/languages/languages.json`.
 
@@ -21,7 +21,7 @@ The first service to consider is the **Languages** service, which indicates whic
 Each language exists as a set of assets in a folder titled with the name of the language (e.g. `rubberduckling`). If you check the folder for the *rubberduckling* language [assets/languages/rubberduckling](https://github.com/mimic-sussex/sema/blob/master/assets/languages/rubberduckling) which includes the language grammar file (i.e. `grammar.ne`) and the language default example (i.e. `code.sem`).  
 
 
-## the **Tutorial** service
+## The **Tutorial** service
 
 The **Tutorial** service provides all the structure and content necessary for adding to Sema interactive Tutorial area. You can find it in Sema's solution in [sema/assets/tutorial/tutorial.json](https://github.com/mimic-sussex/sema/blob/master/assets/tutorial/tutorial.json) or published in `https://YOUR-SEMA-INSTANCE/tutorial/tutorial.json`.
 
@@ -77,7 +77,7 @@ The content is fetched from the **Languages** service to populate the Playground
         ));
         $ready();
       });
-	}
+  }
 ```
 
 For the *Tutorials* there is an orchestration of two services; one that fetches the tutorials' table of contents, and one that fetches the selected tutorial specifically  
@@ -87,29 +87,7 @@ For the *Tutorials* there is an orchestration of two services; one that fetches 
   $: fetchAndLoadDefaultTutorial();
   $: fetchAndLoadDefaultTutorialItems();
 
-  /**
-   * Loads language options from language service and set grammar and default code sources
-  */
-  let loadSidebarLiveCodeOptions = () => {
-		fetch(`/languages/languages.json`)
-      .then(r => r.json())
-      .then(json => {
-        console.log("DEBUG:_layout:loadPlayground");
-        console.log(json)
-        $sidebarLiveCodeOptions = $sidebarLiveCodeOptions.concat(json.map( language => ({
-            id: 1,
-            disabled: false,
-            text: language.name,
-            content : {
-              grammar:  `/languages/${language.name}/grammar.ne`,
-              livecode: `/languages/${language.name}/code.sem`
-            }
-          })
-        ));
-        $ready();
-      });
-	}
-
+  ...
 
   /**
    * Fetches Tutorial table of contents and sets default tutorial (Basics/Introduction)
@@ -123,7 +101,7 @@ For the *Tutorials* there is an orchestration of two services; one that fetches 
         $selected = $tutorials[0].sections[0];
         $ready();
       });
-	}
+  }
 
   /**
    * Fetches and sets the contents of the default tutorial (Basics/Introduction)
@@ -143,4 +121,5 @@ For the *Tutorials* there is an orchestration of two services; one that fetches 
   $: if($params.chapter && $params.section) persistentParams = $param
 ```
 
+Note the last line, where there is a reactive expression for setting up the default selection of the Tutorial Table of Contents combobox which depends on the route's selection parameters given by Routify. That means that for every selection there is a request that downloads a tutorial, sets its content not the stores and hydrates the layout widgets components. 
    
