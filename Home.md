@@ -16,4 +16,4 @@ This wiki is a technical resource that will help you understand what Sema is and
 
 Sema is an open-source project and hopefully this wiki will motivate you to contribute to it. More details on that specifically: 
 
-[How do I contribute to Sema?](https://github.com/mimic-sussex/sema/wiki/How-do-I-contribute-to-Sema%3F)
+[How do I contribute to Sema?](https://github.com/mimic-sussex/sema/wiki/7.-How-do-I-contribute-to-Sema%3F)
