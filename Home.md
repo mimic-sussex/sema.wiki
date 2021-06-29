@@ -2,13 +2,13 @@
 
 This wiki is a technical resource that will help you understand what Sema is and how it is built. You use it to guide your learning and answer questions such as:    
 
-[What is the architecture of Sema?](https://github.com/mimic-sussex/sema/wiki/the-architecture-of-Sema)
+[What is the architecture of Sema?](https://github.com/mimic-sussex/sema/wiki/1.-The-Architecture-of-Sema)
 
-[How to setup Sema on my own web server?](https://github.com/mimic-sussex/sema/wiki/How-to-setup-Sema-on-my-own-web-server%3F)
+[How to setup Sema on my own web server?](https://github.com/mimic-sussex/sema/wiki/6.-How-to-setup-Sema-on-my-own-web-server%3F)
 
-[How do I add a new ML library to Sema?](https://github.com/mimic-sussex/sema/wiki/How-do-I-add-a-new-ML-library-to-Sema%3F)
+[How do I add a new ML library to Sema?](https://github.com/mimic-sussex/sema/wiki/4.-How-do-I-create-and-add-a-new-widget-to-Sema%3F)
 
-[How do I create and add a new widget to Sema?](https://github.com/mimic-sussex/sema/wiki/How-do-I-create-and-add-a-new-widget-to-Sema%3F)
+[How do I create and add a new widget to Sema?](https://github.com/mimic-sussex/sema/wiki/4.-How-do-I-create-and-add-a-new-widget-to-Sema%3F)
 
 [How do the Svelte stores in Sema work?](https://github.com/mimic-sussex/sema/wiki/How-do-the-Svelte-stores-in-Sema-work%3F)
 
