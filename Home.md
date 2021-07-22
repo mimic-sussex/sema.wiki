@@ -10,7 +10,7 @@ This wiki is a technical resource that will help you understand what Sema is and
 
 [How do I create and add a new widget to Sema?](https://github.com/mimic-sussex/sema/wiki/4.-How-do-I-create-and-add-a-new-widget-to-Sema%3F)
 
-[How do I add my own documentation to Sema?](https://github.com/mimic-sussex/sema/wiki/How-do-I-add-documentation%3F)
+[How do I add my own documentation to Sema?](https://github.com/mimic-sussex/sema/wiki/How-do-I-add-my-own-documentation-to-Sema%3F)
 
 [How do the Svelte stores in Sema work?](https://github.com/mimic-sussex/sema/wiki/How-do-the-Svelte-stores-in-Sema-work%3F)
 
