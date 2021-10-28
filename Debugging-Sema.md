@@ -1,6 +1,6 @@
-Here are some reccomended utilities you may use to debug sema.
+Here are some recommended utilities you may use to debug sema.
 
-**VS Code's built-in debugger configuration (launch.json)**
+# VS Code's built-in debugger configuration (launch.json)
 
 If you want to use the handy VS Code's built-in debugger with Sema (breakpoints, inspection) 
 
@@ -34,7 +34,7 @@ https://github.com/sveltejs/sapper-legacy.svelte.dev/issues/37
 
 
 
-**svelte-devtools**
+# svelte-devtools
 
 Chrome extension for the Svelte javascript framework. It allows you to inspect the Svelte state and component hierarchies in the Chrome Developer Tools.
 
@@ -42,7 +42,8 @@ https://chrome.google.com/webstore/detail/svelte-devtools
 
 Install this on the Chrome instance spawned by the VS Code debugger
 
-**web-audio-inspector**
+
+# web-audio-inspector
 
 Chrome extension adds a panel to Chrome Developer Tools that for inspecting the live web audio graph of a web page. 
 
