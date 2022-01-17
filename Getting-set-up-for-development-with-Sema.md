@@ -1,5 +1,3 @@
-# Getting set up for development with Sema
-
 If you want to contribute and/or run Sema locally you are in the right place. If you have any trouble with these instructions, please follow the [contributing guidelines](https://github.com/mimic-sussex/sema/blob/master/CONTRIBUTING.md) and open an issue.
 
 ## Dependencies
