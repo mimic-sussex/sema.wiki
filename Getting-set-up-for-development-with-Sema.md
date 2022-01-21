@@ -44,4 +44,4 @@ Once you have sema running as a node application, you can load it on your browse
 Uncaught Error: supabaseUrl is required.
 ```
 
-- This error means that you are missing a correct api key in your .env file. Follow the instructions above on [how to set up a supabase backend](#connecting-to-a-supabase-backend) to get this set up.
+- This error means that you are missing a correct URL to your back-end in your .env file. Follow the instructions above on [how to set up a supabase backend](#connecting-to-a-supabase-backend) to get this set up.
