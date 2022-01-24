@@ -41,12 +41,20 @@ Once you have sema running as a node application, you can load it on your browse
 By default when running npm install, we install the sema-engine package from npm. This is the most recent stable version of the engine. However, if you wish to develop with a local copy of the engine you need to follow the following steps.
 - Clone the [sema-engine repo](https://github.com/mimic-sussex/sema-engine)
 ```git clone https://github.com/mimic-sussex/sema-engine```
+
+- If you plan on making your own changes, install the [prerequisites](https://github.com/mimic-sussex/sema-engine/blob/main/README.md#prerequisites).
+
+- Install and build the engine. Follow the [instructions here](https://github.com/mimic-sussex/sema-engine/blob/main/README.md#build).
+
 - Change directory to your sema install. ```cd path/to/sema```
+
+- Optional step: ```git checkout develop```. This changes to the development branch, if you want to work with the most recent updates this is for you.
+
 - Run ```npm link /path/to/sema-engine```
 
-This will tell sema to use your local copy of the engine.
+This will tell sema to use your local copy of the engine. If you make any changes make sure to rebuild the engine (see [sema-engine README.md](https://github.com/mimic-sussex/sema-engine/blob/main/README.md#build) for details).
 
-Make sure, that you follow the instructions on the sema-engine README for installation and building changes.
+Keep in mind, if you run ```npm install` on sema again, it will remove all locally linked modules. You will have to run ```npm link /path/to/sema-engine``` again.
 
 ## Troubleshooting
 
