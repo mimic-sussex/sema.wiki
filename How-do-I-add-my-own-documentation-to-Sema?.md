@@ -88,12 +88,12 @@ A design and usability choice we have made, is to not allow nesting in our sideb
 
 for example:
 ```
-live coding
-|->languages
-    |->my language folder
-       ->my first language.md X!!
+live coding✔️
+|->languages✔️
+    |->my language folder✔️
+       ->my first language.md ❌!!
 
 ```
-will not display in the sidebar, as we have hard limits internally.
+The last entry will not display in the sidebar, as we have hard limits internally.
 
 
