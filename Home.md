@@ -26,6 +26,7 @@ This wiki is a technical resource that will help you understand what Sema is and
 
 [Debugging Sema](https://github.com/mimic-sussex/sema/wiki/Debugging-Sema)
 
+[Design Guide](https://github.com/mimic-sussex/sema/wiki/Design-Guide)
 
 
 Sema is an open-source project and hopefully this wiki will motivate you to contribute to it.
