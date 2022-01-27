@@ -1,4 +1,4 @@
-# Design Standards (in progress)
+# Design Guide (in progress)
 
 If you plan on contributing a new feature/change please give this document a read to familiarize yourself with the current design ethos and standards. Try to fit your idea within the current schema. However if you have a major change to suggest, please open an issue and it can be discussed.
 
