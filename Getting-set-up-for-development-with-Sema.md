@@ -37,7 +37,7 @@ $ npm run dev
 Once you have sema running as a node application, you can load it on your browser on the following ports
 - npm run dev, go to [http://localhost:5000](http://localhost:5000) on your browser
 
-## Working with the Sema engine
+## Working with the Sema and the Sema engine
 By default when running npm install, we install the sema-engine package from npm. This is the most recent stable version of the engine. However, if you wish to develop with a local copy of the engine you need to follow the following steps.
 - Clone the [sema-engine repo](https://github.com/mimic-sussex/sema-engine)
 ```git clone https://github.com/mimic-sussex/sema-engine```
