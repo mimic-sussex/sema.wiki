@@ -21,7 +21,7 @@ SUPABASE_ANON_KEY="YOUR SUPABASE ANON KEY"
 ```
 
 ### Replicating the database
-The next step is to replicate the database structure that we use for storing playgrounds, profiles etc. We provide an SQL script for this [***this will be coming soon***](). Run this using the supabase dashboard by creating a new sql query.
+The next step is to replicate the database structure that we use for storing playgrounds, profiles etc. We provide an SQL script for this [here](https://gist.github.com/smilo7/154589a4a3f3e72f6cde363ff53a0623). Copy, and run this using the supabase dashboard by creating a new sql query.
 
 ## How to build and run the Sema playground on your machine
 
