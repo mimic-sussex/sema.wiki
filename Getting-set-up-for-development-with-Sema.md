@@ -13,7 +13,7 @@ Sema requires the following dependencies to be installed:
  In order to run, Sema must connect with an api key to a [Supabase backend](https://supabase.com).
  - You can either install supabase locally by following [these instructions](https://supabase.com/docs/guides/local-development), or connect to a [free hosted project](https://app.supabase.io/).
 
-Once you have set up a project either locally or online you need to copy your api keys into a .env file in the root directory of your sema folder.
+Once you have set up a project either locally or online you need to copy your api keys into a **.env** file in the root directory of your sema folder.
 
 ```
 SUPABASE_URL="https://YOUR PROJECT URL.supabase.co"
