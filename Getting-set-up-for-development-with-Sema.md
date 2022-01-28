@@ -26,6 +26,11 @@ Your project url can be found via the supabase dashboard by going to
    - Copy your project URL from the Config section.
 
 
+Next, you want to navigate to
+- Authentication -> Settings
+   - Change the site URL to `localhost:5000`.
+
+
 ### Replicating the database
 The next step is to replicate the database structure that we use for storing playgrounds, profiles etc. We provide an SQL script for this [here](https://gist.github.com/smilo7/154589a4a3f3e72f6cde363ff53a0623). Copy, and run this using the supabase dashboard by creating a new sql query.
 
