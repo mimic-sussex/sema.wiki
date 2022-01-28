@@ -74,3 +74,8 @@ Uncaught Error: supabaseUrl is required.
 ```
 
 - This error means that you are missing a correct URL to your back-end in your .env file. Follow the instructions above on [how to set up a supabase backend](#connecting-to-a-supabase-backend) to get this set up.
+
+### Github and Discord signups are not working on my install?
+These won't work by default. You have to set up Oauth apps with each provider if you want this feature to work. Check out these supabase tutorials to do so:
+   - https://supabase.com/docs/guides/auth/auth-github
+   - https://supabase.com/docs/guides/auth/auth-discord
