@@ -17,7 +17,7 @@ Once you have set up a project either locally or online you need to copy your ap
 
 ```
 SUPABASE_URL="https://YOUR PROJECT URL.supabase.co"
-SUPABASE_ANON_"KEY=YOUR SUPABASE ANON KEY"
+SUPABASE_ANON_KEY="YOUR SUPABASE ANON KEY"
 ```
 
 ### Replicating the database
